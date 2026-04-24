@@ -1,0 +1,1 @@
+This project represents a modern digital studio focused on delivering high-quality creative and technical solutions for brands and businesses. Led by its co-founders, Divij & Tanmay, the studio aims to combine design, technology, and strategy to create impactful digital experiences.
