@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Policies | Kalorate - Premium Digital Agency</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Outfit', 'sans-serif'] },
+                    colors: {
+                        dark: '#050505',
+                        brand: { 500: '#9b51e0', 600: '#8237c7' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Outfit', sans-serif; background-color: #050505; color: #f8fafc; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), border 0.4s;
+        }
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border: 1px solid #9b51e0;
+            box-shadow: 0 10px 40px -10px rgba(155, 81, 224, 0.2);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #ffffff, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-policy-hero {
+            background: linear-gradient(to bottom, rgba(5,5,5,0.8), #050505), url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1920&q=80') center/cover;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden selection:bg-brand-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#050505]/80 backdrop-blur-md border-b border-white/10 transition-all">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-5 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold tracking-tight text-white flex items-center gap-2">
+                <i class="fa-solid fa-shapes text-brand-500"></i> Kalorate
+            </a>
+            <div class="hidden md:flex gap-8 items-center font-medium">
+                <a href="index.html" class="hover:text-brand-500 transition-colors">Home</a>
+                <a href="about.html" class="hover:text-brand-500 transition-colors">About Us</a>
+                <a href="index.html#services" class="hover:text-brand-500 transition-colors">Services</a>
+                <a href="index.html#contact" class="bg-white text-dark px-6 py-2.5 rounded-full hover:bg-brand-500 hover:text-white transition-all shadow-lg hover:shadow-brand-500/50">Start a Project</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative w-full h-[60vh] bg-policy-hero flex items-center justify-center pt-20">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#050505] to-transparent"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-6">
+            <div data-aos="fade-down" data-aos-duration="1000">
+                <span class="px-4 py-2 rounded-full border border-brand-500/50 text-brand-500 text-sm font-semibold tracking-wide uppercase bg-brand-500/10 mb-6 inline-block">Terms & Guidelines</span>
+            </div>
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 tracking-tight" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+                Our <span class="gradient-text">Policies.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="400">
+                Clear expectations for a seamless, professional, and transparent collaboration.
+            </p>
+        </div>
+    </header>
+
+    <!-- Policies Grid Section -->
+    <section class="py-20 bg-[#050505] relative overflow-hidden">
+        <div class="absolute left-0 top-1/4 w-96 h-96 bg-brand-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute right-0 bottom-1/4 w-96 h-96 bg-brand-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- 1. Payment Policy -->
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-wallet text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">1. Payment Policy</h3>
+                    <ul class="text-gray-400 space-y-2 text-sm leading-relaxed list-disc list-inside">
+                        <li>50% advance payment is required before initiating any project.</li>
+                        <li>The remaining 50% must be paid before final delivery.</li>
+                        <li>No final files or deliverables will be handed over without full payment.</li>
+                        <li>Payments are <strong>non-refundable</strong> once project work has commenced.</li>
+                    </ul>
+                </div>
+
+                <!-- 2. Revision Policy -->
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-pen-nib text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">2. Revision Policy</h3>
+                    <ul class="text-gray-400 space-y-2 text-sm leading-relaxed list-disc list-inside">
+                        <li>Limited revisions are included (usually 2–3 rounds depending on your chosen package).</li>
+                        <li>Extra revisions beyond the package will be charged separately.</li>
+                        <li>Major scope changes requested after initial concept approval will be treated as a new project.</li>
+                    </ul>
+                </div>
+
+                <!-- 3. Delivery Timeline -->
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-calendar-check text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">3. Delivery Timeline</h3>
+                    <p class="text-gray-400 text-sm mb-2">Timelines depend entirely on project scope. Standard estimates:</p>
+                    <ul class="text-gray-400 space-y-2 text-sm leading-relaxed list-disc list-inside">
+                        <li><strong>Graphic Design:</strong> 2–5 business days.</li>
+                        <li><strong>Website / UI UX:</strong> 5–10 business days.</li>
+                        <li><strong>Video Editing:</strong> 2–4 business days.</li>
+                        <li class="text-brand-500 mt-2 italic">Note: Delays can occur if client feedback is submitted late.</li>
+                    </ul>
+                </div>
+
+                <!-- 4. Client Responsibilities -->
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-clipboard-user text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">4. Client Responsibilities</h3>
+                    <ul class="text-gray-400 space-y-2 text-sm leading-relaxed list-disc list-inside">
+                        <li>Clients must provide all required content (text, images, branding references) on time.</li>
+                        <li>Ensure clear communication and constructive feedback during checkpoints.</li>
+                        <li>Delays in your response will directly affect the final delivery timeline.</li>
+                    </ul>
+                </div>
+
+                <!-- 5. Cancellation Policy -->
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="500">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-ban text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">5. Cancellation Policy</h3>
+                    <ul class="text-gray-400 space-y-2 text-sm leading-relaxed list-disc list-inside">
+                        <li>If a client cancels after the project has started, the 50% advance payment will not be refunded.</li>
+                        <li>If the project is paused for more than 7–10 days without a response from the client, the project may be officially closed.</li>
+                    </ul>
+                </div>
+
+                <!-- 6. Usage Rights -->
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="600">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-copyright text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">6. Usage Rights</h3>
+                    <ul class="text-gray-400 space-y-2 text-sm leading-relaxed list-disc list-inside">
+                        <li>Final delivered designs can be fully utilized by the client for business purposes.</li>
+                        <li>Kalorate reserves the right to showcase the finalized work in our public portfolio (e.g., Behance, Instagram).</li>
+                        <li>Source files are provided only if explicitly stated in your original project package.</li>
+                    </ul>
+                </div>
+
+                <!-- 7. Content Policy -->
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-shield-halved text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">7. Content Policy</h3>
+                    <ul class="text-gray-400 space-y-2 text-sm leading-relaxed list-disc list-inside">
+                        <li>We strictly prohibit the usage of illegal, harmful, or copyrighted content without explicit permission.</li>
+                        <li>The client is 100% liable and responsible for the legality of the text and media they provide to us.</li>
+                    </ul>
+                </div>
+
+                <!-- 8. Communication Policy -->
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-headset text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">8. Communication Policy</h3>
+                    <ul class="text-gray-400 space-y-2 text-sm leading-relaxed list-disc list-inside">
+                        <li>All official project communication will be handled exclusively via Email and WhatsApp.</li>
+                        <li><strong>Working Hours:</strong> Mon-Fri, 10:00 AM - 6:00 PM.</li>
+                        <li>Urgent assignments required outside of standard working hours will incur expedited/extra charges.</li>
+                    </ul>
+                </div>
+
+                <!-- 9. Quality Assurance -->
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-award text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">9. Quality Assurance</h3>
+                    <ul class="text-gray-400 space-y-2 text-sm leading-relaxed list-disc list-inside">
+                        <li>We guarantee 100% original, premium, and high-quality deliverables.</li>
+                        <li>All graphic and web assets are meticulously optimized for modern digital platforms and optimal user experience.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Call to Action -->
+    <section class="py-16 border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-6 text-center" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-4">Agree with our terms? Let's build something great.</h2>
+            <p class="text-gray-400 mb-8">We ensure complete transparency so there are no surprises, just phenomenal results.</p>
+            <a href="index.html#contact" class="inline-block bg-brand-500 text-white px-8 py-3 rounded-full font-bold hover:bg-brand-600 transition-all shadow-lg hover:shadow-brand-500/50">
+                Start Your Project <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-10 bg-[#020202]">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-2xl font-bold flex items-center gap-2 mb-4 md:mb-0">
+                <i class="fa-solid fa-shapes text-brand-500"></i> Kalorate
+            </div>
+            <div class="text-gray-500 text-sm space-x-4">
+                <a href="index.html" class="hover:text-white transition">Home</a>
+                <a href="about.html" class="hover:text-white transition">About Us</a>
+                <a href="policy.html" class="text-brand-500">Policies</a>
+            </div>
+            <p class="text-gray-500 text-sm mt-4 md:mt-0">© 2026 Kalorate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script Setup -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800
+        });
+    </script>
+</body>
+</html>

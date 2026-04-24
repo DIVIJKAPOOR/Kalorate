@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Kalorate - Digital Excellence</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans:['Outfit', 'sans-serif'] },
+                    colors: {
+                        dark: '#050505',
+                        brand: { 500: '#9b51e0', 600: '#8237c7' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Outfit', sans-serif; background-color: #050505; color: #f8fafc; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), border 0.4s;
+        }
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border: 1px solid #9b51e0;
+            box-shadow: 0 10px 40px -10px rgba(155, 81, 224, 0.2);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #ffffff, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-about-hero {
+            background: linear-gradient(to bottom, rgba(5,5,5,0.7), #050505), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80') center/cover;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden selection:bg-brand-500 selection:text-white">
+
+    <!-- Premium Navigation -->
+    <nav class="fixed w-full z-50 bg-[#050505]/80 backdrop-blur-md border-b border-white/10 transition-all">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="text-3xl font-bold tracking-tight text-white flex items-center gap-2">
+                <i class="fa-solid fa-shapes text-brand-500"></i> Kalorate
+            </a>
+            
+            <!-- Desktop Links -->
+            <div class="hidden md:flex gap-8 items-center font-medium">
+                <a href="index.html" class="hover:text-brand-500 transition-colors">Home</a>
+                <a href="about.html" class="text-brand-500 transition-colors">About Us</a>
+                <a href="index.html#services" class="hover:text-brand-500 transition-colors">Services</a>
+                <a href="policy.html" class="hover:text-brand-500 transition-colors">Policies</a>
+                <a href="index.html#contact" class="bg-white text-dark px-6 py-2.5 rounded-full hover:bg-brand-500 hover:text-white transition-all shadow-lg hover:shadow-brand-500/50">Start a Project</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative w-full h-[70vh] bg-about-hero flex items-center justify-center pt-20">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#050505] to-transparent"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-6">
+            <div data-aos="fade-down" data-aos-duration="1000">
+                <span class="px-4 py-2 rounded-full border border-brand-500/50 text-brand-500 text-sm font-semibold tracking-wide uppercase bg-brand-500/10 mb-6 inline-block">Our Story</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+                Driven by <br><span class="gradient-text">Agility & Innovation.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="400">
+                Welcome to Kalorate. We are a fast-moving, next-generation digital agency dedicated to helping ambitious brands scale faster and stand out effortlessly.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Story & Founders Section -->
+    <section class="py-24 bg-[#050505] relative overflow-hidden">
+        <div class="absolute right-0 top-0 w-96 h-96 bg-brand-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute left-0 bottom-0 w-96 h-96 bg-brand-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            
+            <!-- Co-Founders & Mission (Startup Energy) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">Led by <span class="text-brand-500">Divij & Tanmay</span></h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-6">
+                        Founded with a burning vision to deliver high-impact digital solutions, Kalorate is led by its visionary co-founders, Divij & Tanmay. As a fast-paced, highly agile digital collective, we completely eliminate the red tape and delays of traditional agencies. 
+                    </p>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-6">
+                        We bring elite "startup energy" to every single project—combining fierce focus, hyper-creativity, and relentless innovation. The goal is simple: outmaneuver the competition by delivering world-class brand experiences, unmatched responsiveness, and measurable real-world results.
+                    </p>
+                </div>
+                <div class="relative rounded-3xl overflow-hidden group" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1552581234-26160f608093?auto=format&fit=crop&w=1000&q=80" alt="Divij and Tanmay Founders" class="w-full h-[550px] object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-brand-500/20 mix-blend-overlay"></div>
+                </div>
+            </div>
+
+            <!-- Vision Statement Card -->
+            <div class="glass-card rounded-3xl p-10 md:p-16 text-center max-w-4xl mx-auto mb-24" data-aos="zoom-in">
+                <i class="fa-solid fa-rocket text-5xl text-brand-500 mb-6 animate-pulse"></i>
+                <h3 class="text-3xl md:text-4xl font-bold mb-6">Our Vision</h3>
+                <p class="text-xl md:text-2xl text-gray-300 leading-relaxed font-light">
+                    "To empower disruptive businesses with high-quality, modern digital solutions that elevate their brand presence and drastically accelerate their growth."
+                </p>
+            </div>
+
+            <!-- Fresh Forward Thinking & Expertise (Fixed Image) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center flex-col-reverse lg:flex-row-reverse">
+                <div data-aos="fade-left" class="lg:order-2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">A Forward-Thinking <br><span class="gradient-text">Approach.</span></h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-6">
+                        Unburdened by old ways of working, we bring a fresh and highly progressive perspective to design and content—perfectly marrying breathtaking aesthetics with hardcore, performance-driven data.
+                    </p>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        Our agile expertise spans across luxury graphic design, cutting-edge website development, intuitive UI/UX, viral-worthy video editing, and aggressive digital marketing. We move fast, adapt quickly, and build completely custom, end-to-end solutions that scale exactly as fast as you do.
+                    </p>
+                </div>
+                <div class="relative rounded-3xl overflow-hidden group lg:order-1" data-aos="fade-right">
+                    <!-- Updated with a highly reliable, premium Unsplash tech/design image -->
+                    <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1000&q=80" alt="Creative Digital Strategy" class="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-700 grayscale hover:grayscale-0">
+                    <div class="absolute inset-0 bg-brand-500/10 mix-blend-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The 4 Pillar Approach Grid -->
+    <section class="py-24 relative bg-[#0a0a0a]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-500/50 text-brand-500 text-sm font-semibold tracking-wide uppercase bg-brand-500/10 mb-4">
+                    <i class="fa-solid fa-bolt"></i> The Kalorate Method
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Core <span class="gradient-text">Advantage</span></h2>
+                <div class="w-24 h-1 bg-brand-500 mx-auto rounded-full mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Pillar 1 -->
+                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-chess-knight text-4xl text-brand-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Strategic & Creative Execution</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        We don't just "make things look pretty." We combine deep market psychology with unparalleled creativity to execute campaigns that connect instantly with your target audience.
+                    </p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-wand-magic-sparkles text-4xl text-brand-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Clean, Modern & Premium Design</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        First impressions matter. We specialize in pixel-perfect aesthetics—building minimal, sleek, and high-end visual identities that immediately position you as a market leader.
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-chart-line text-4xl text-brand-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Result-Oriented Solutions</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Aesthetic value means nothing without performance. Every website, edit, and ad we create is strictly engineered to increase conversions, generate leads, and multiply your ROI.
+                    </p>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fa-solid fa-handshake-angle text-4xl text-brand-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Highly Personalized Collaboration</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Because we are an agile team, you don't get passed down to a junior assistant. You work directly with the experts. Our communication is flawless, fast, and entirely focused on you.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-brand-600 relative overflow-hidden text-center">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto px-6 relative z-10" data-aos="zoom-in">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Ready to work with Divij & Tanmay?</h2>
+            <p class="text-white/80 text-xl mb-10">Let’s combine speed, creativity, and strategy to build an empire.</p>
+            <a href="index.html#contact" class="inline-block bg-white text-brand-600 px-10 py-4 rounded-full font-bold text-lg hover:bg-dark hover:text-white transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1">
+                Start a Conversation <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Comprehensive Footer -->
+    <footer class="border-t border-white/10 pt-16 pb-8 bg-[#020202]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <!-- Branding -->
+                <div>
+                    <a href="index.html" class="text-3xl font-bold tracking-tight text-white flex items-center gap-2 mb-4">
+                        <i class="fa-solid fa-shapes text-brand-500"></i> Kalorate
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 max-w-sm">
+                        Crafting digital excellence through breathtaking design, smooth development, and elite digital marketing strategies.
+                    </p>
+                </div>
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-brand-500 transition-colors"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand-500/50"></i>Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-brand-500 transition-colors"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand-500/50"></i>About Us</a></li>
+                        <li><a href="index.html#services" class="text-gray-400 hover:text-brand-500 transition-colors"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand-500/50"></i>Our Services</a></li>
+                        <li><a href="policy.html" class="text-gray-400 hover:text-brand-500 transition-colors"><i class="fa-solid fa-chevron-right text-xs mr-2 text-brand-500/50"></i>Policies & Terms</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Contact Us</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope mt-1 text-brand-500"></i>
+                            <span class="text-gray-400">divijkapoor1999@gmail.com</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-clock mt-1 text-brand-500"></i>
+                            <span class="text-gray-400">Mon - Fri <br> 10:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Copyright -->
+            <div class="border-t border-white/5 pt-8 text-center text-gray-600 text-sm flex flex-col md:flex-row justify-between items-center">
+                <p>© 2026 Kalorate. All rights reserved.</p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <a href="policy.html" class="hover:text-brand-500 transition">Terms of Service</a>
+                    <a href="policy.html" class="hover:text-brand-500 transition">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Script Setup -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800
+        });
+    </script>
+</body>
+</html>
